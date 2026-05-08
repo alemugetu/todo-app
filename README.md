@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Python Terminal To-Do List App
 
 A simple terminal-based To-Do List application built with Python.
@@ -157,3 +158,6 @@ Alemu Getu
 # License
 
 This project is open-source and free to use.
+=======
+# todo-app
+>>>>>>> 02fd2d5fae21ce25e75b48a90fd1d41c7174fa31
